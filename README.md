@@ -1,4 +1,4 @@
-# ai-resume-placement-analyzer
+
 # AI-Powered Placement & Resume Analyzer
 
 A full-stack MERN application that evaluates student resumes against target job descriptions, calculates ATS compatibility scores, identifies missing technical keywords, and tracks historical improvements.
